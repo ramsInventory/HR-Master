@@ -4,126 +4,210 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HR Master | Dashboard</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
 
-        body {
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background: #F7F5EC;
-            font-family: "DM Sans", Arial, sans-serif;
-            color: #17221D;
-        }
+    <title>HR MASTER | Dashboard</title>
 
-        .dashboard {
-            width: min(90%, 750px);
-            padding: 55px 35px;
-            background: #FFFFFF;
-            border-radius: 20px;
-            text-align: center;
-            box-shadow: 0 20px 65px rgba(23, 62, 50, 0.12);
-        }
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-        .brand {
-            color: #173E32;
-            font-size: 20px;
-            font-weight: 700;
-            letter-spacing: 2px;
-            margin-bottom: 45px;
-        }
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-        .brand span {
-            color: #C5A66A;
-        }
-
-        .welcome {
-            color: #C5A66A;
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 3px;
-            margin-bottom: 15px;
-        }
-
-        h1 {
-            color: #173E32;
-            font-size: clamp(30px, 6vw, 48px);
-            margin-bottom: 15px;
-        }
-
-        .description {
-            color: #777F79;
-            font-size: 14px;
-        }
-
-        .logout {
-            margin-top: 35px;
-            padding: 13px 30px;
-            border: none;
-            border-radius: 8px;
-            background: #173E32;
-            color: white;
-            font-size: 13px;
-            font-weight: 700;
-            cursor: pointer;
-        }
-
-        .logout:hover {
-            background: #245844;
-        }
-    </style>
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="dashboard.css">
 </head>
+
 <body>
 
-    <main class="dashboard">
-        <div class="brand">HR<span>MASTER</span></div>
+    <div class="dashboard-container">
 
-        <p class="welcome">WELCOME TO YOUR DASHBOARD</p>
+        <!-- Header -->
+        <header class="header">
 
-        <h1>RAMKUMAR</h1>
+            <a href="#" class="brand">
+                HR <span>MASTER</span>
+            </a>
 
-        <p class="description">
-            You have successfully logged in.
-        </p>
+            <div class="header-right">
 
-        <button class="logout" id="logoutButton">Logout</button>
-    </main>
+                <span class="welcome-text">
+                    Welcome Back, <span id="userName">Student</span>
+                </span>
 
+                <div class="user-avatar">U</div>
+
+            </div>
+
+        </header>
+
+
+        <main>
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+
+                <div class="welcome-content">
+
+                    <p class="eyebrow">YOUR CAREER JOURNEY</p>
+
+                    <h1>
+                        Welcome to <span>HR MASTER.</span>
+                    </h1>
+
+                    <p class="description">
+                        Your journey towards career success starts here.
+                        Explore your opportunities and take the next step.
+                    </p>
+
+                </div>
+
+                <div class="welcome-decoration">
+                    <span>✦</span>
+                </div>
+
+            </section>
+
+
+            <!-- Dashboard Options -->
+            <section class="options-section">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">GET STARTED</p>
+
+                    <h2>What would you like to do?</h2>
+
+                    <p>
+                        Select an option to continue your journey.
+                    </p>
+
+                </div>
+
+
+                <div class="options-grid">
+
+                    <!-- AI Assistant -->
+                    <article class="option-card">
+
+                        <div class="card-top">
+
+                            <div class="card-icon">✧</div>
+
+                            <span class="card-number">01</span>
+
+                        </div>
+
+                        <span class="card-label">
+                            AI POWERED SUPPORT
+                        </span>
+
+                        <h3>AI Assistant</h3>
+
+                        <p>
+                            Get career guidance, clear your doubts and
+                            receive intelligent assistance.
+                        </p>
+
+                        <button
+                            class="card-button"
+                            onclick="openFeature('AI Assistant')">
+
+                            Explore Assistant <span>→</span>
+
+                        </button>
+
+                    </article>
+
+
+                    <!-- Mock Interview -->
+                    <article class="option-card">
+
+                        <div class="card-top">
+
+                            <div class="card-icon">◎</div>
+
+                            <span class="card-number">02</span>
+
+                        </div>
+
+                        <span class="card-label">
+                            PRACTICE & PREPARE
+                        </span>
+
+                        <h3>Mock Interview</h3>
+
+                        <p>
+                            Practice interview questions and build
+                            confidence before your actual interview.
+                        </p>
+
+                        <button
+                            class="card-button"
+                            onclick="openFeature('Mock Interview')">
+
+                            Start Practice <span>→</span>
+
+                        </button>
+
+                    </article>
+
+
+                    <!-- Interview -->
+                    <article class="option-card">
+
+                        <div class="card-top">
+
+                            <div class="card-icon">↗</div>
+
+                            <span class="card-number">03</span>
+
+                        </div>
+
+                        <span class="card-label">
+                            RECRUITMENT PROCESS
+                        </span>
+
+                        <h3>Interview</h3>
+
+                        <p>
+                            Continue to the interview process and
+                            explore your recruitment opportunities.
+                        </p>
+
+                        <button
+                            class="card-button"
+                            onclick="openFeature('Interview')">
+
+                            Continue <span>→</span>
+
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+
+            <p>© 2026 HR MASTER. All rights reserved.</p>
+
+            <span>BUILD YOUR CAREER WITH CONFIDENCE</span>
+
+        </footer>
+
+    </div>
+
+
+    <!-- Supabase Library -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-    <script>
-        const supabaseClient = window.supabase.createClient(
-            "https://ijjwztisuyavzcaotats.supabase.co",
-            "sb_publishable_E2wn0QhCJEKI7GYc3pDTKA_SmrPaM3p"
-        );
-
-        async function checkLogin() {
-            const { data, error } = await supabaseClient.auth.getSession();
-
-            if (error || !data.session) {
-                window.location.replace("signup.html");
-            }
-        }
-
-        checkLogin();
-
-        document.getElementById("logoutButton").addEventListener("click", async function () {
-            const { error } = await supabaseClient.auth.signOut();
-
-            if (error) {
-                alert("Logout failed. Please try again.");
-                return;
-            }
-
-            window.location.replace("signup.html");
-        });
-    </script>
+    <!-- Dashboard JavaScript -->
+    <script src="dashboard.js"></script>
 
 </body>
 </html>
